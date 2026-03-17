@@ -3,9 +3,12 @@ from bun import Bun
 
 class TestBun:
 
-    def test_bun_initialization(self):
+    def test_bun_initialization_name(self):
         bun = Bun("standard bun", 14.5)
         assert bun.name == "standard bun"
+
+    def test_bun_initialization_price(self):
+        bun = Bun("standard bun", 14.5)
         assert bun.price == 14.5
 
     def test_bun_get_name(self):

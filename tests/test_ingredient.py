@@ -4,11 +4,17 @@ from ingredient_types import INGREDIENT_TYPE_SAUCE, INGREDIENT_TYPE_FILLING
 
 class TestIngredient:
 
-    def test_ingredient_initialization(self):
+    def test_ingredient_initialization_name(self):
+        ingredient = Ingredient(INGREDIENT_TYPE_FILLING, "tomato", 22.5)
+        assert ingredient.name == "tomato"
+
+    def test_ingredient_initialization_price(self):
+        ingredient = Ingredient(INGREDIENT_TYPE_FILLING, "tomato", 22.5)
+        assert ingredient.price == 22.5
+    
+    def test_ingredient_initialization_type(self):
         ingredient = Ingredient(INGREDIENT_TYPE_FILLING, "tomato", 22.5)
         assert ingredient.type == "FILLING"
-        assert ingredient.name == "tomato"
-        assert ingredient.price == 22.5
 
     def test_ingredient_get_type(self):
         ingredient = Ingredient(INGREDIENT_TYPE_SAUCE, "sour", 22.5)
